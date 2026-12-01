@@ -15,7 +15,7 @@ ICT Professional and AI-Powered Fullstack Developer with 4+ years of humanitaria
 #### Connect With Me
 - **LinkedIn:** [Fikru Diriba](https://www.linkedin.com/in/fikru-diriba-92a3492ba/)
 - **Behance:** [fikrudiriba](https://www.behance.net/fikrudiriba)
-- **Email:** Fikru.diriba28@gmail.com## Hi there 👋
+- **Email:** Fikru.diriba28@gmail.com
 
 <!--
 **Mr-Fiker/Mr-Fiker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

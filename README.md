@@ -1,4 +1,4 @@
-### Hi, I'm Fikru Diriba Regassa (`Mr_Fiker`) 👋
+### Hi, I'm Fikru Diriba  (`Mr_Fiker`) 👋
 
 ICT Professional and AI-Powered Fullstack Developer with 4+ years of humanitarian field operations experience and a background in Electrical & Computer Engineering. I build responsive web applications, cross-platform mobile apps, and automated content pipelines.
 
